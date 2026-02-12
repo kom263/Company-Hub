@@ -1,0 +1,268 @@
+{
+    "companies": [
+        {
+            "id": 1,
+            "name": "Nexora Technologies",
+            "industry": "Technology",
+            "location": "San Francisco, USA",
+            "founded": 2012,
+            "employees": 4500,
+            "revenue": "$1.2B",
+            "description": "AI-powered enterprise solutions for modern businesses, specializing in machine learning and cloud infrastructure.",
+            "website": "https://nexora.example.com"
+        },
+        {
+            "id": 2,
+            "name": "GreenLeaf Energy",
+            "industry": "Energy",
+            "location": "Berlin, Germany",
+            "founded": 2008,
+            "employees": 2200,
+            "revenue": "$850M",
+            "description": "Renewable energy company focused on solar and wind power generation across Europe.",
+            "website": "https://greenleaf.example.com"
+        },
+        {
+            "id": 3,
+            "name": "MediCore Health",
+            "industry": "Healthcare",
+            "location": "Boston, USA",
+            "founded": 2005,
+            "employees": 8000,
+            "revenue": "$3.5B",
+            "description": "Leading healthcare technology company providing digital health platforms and telemedicine solutions.",
+            "website": "https://medicore.example.com"
+        },
+        {
+            "id": 4,
+            "name": "FinEdge Capital",
+            "industry": "Finance",
+            "location": "London, UK",
+            "founded": 2015,
+            "employees": 1200,
+            "revenue": "$500M",
+            "description": "Fintech startup revolutionizing peer-to-peer lending and digital banking experiences.",
+            "website": "https://finedge.example.com"
+        },
+        {
+            "id": 5,
+            "name": "AgroVista Farms",
+            "industry": "Agriculture",
+            "location": "Mumbai, India",
+            "founded": 2010,
+            "employees": 3500,
+            "revenue": "$420M",
+            "description": "Precision agriculture and smart farming solutions leveraging IoT and satellite imaging.",
+            "website": "https://agrovista.example.com"
+        },
+        {
+            "id": 6,
+            "name": "CloudSphere Inc.",
+            "industry": "Technology",
+            "location": "Seattle, USA",
+            "founded": 2016,
+            "employees": 900,
+            "revenue": "$180M",
+            "description": "Cloud-native DevOps platform enabling seamless CI/CD pipelines and infrastructure automation.",
+            "website": "https://cloudsphere.example.com"
+        },
+        {
+            "id": 7,
+            "name": "EduBridge Learning",
+            "industry": "Education",
+            "location": "Bangalore, India",
+            "founded": 2014,
+            "employees": 1500,
+            "revenue": "$95M",
+            "description": "EdTech company providing personalized online learning experiences with AI-driven course recommendations.",
+            "website": "https://edubridge.example.com"
+        },
+        {
+            "id": 8,
+            "name": "AutoDrive Motors",
+            "industry": "Automotive",
+            "location": "Detroit, USA",
+            "founded": 2018,
+            "employees": 2800,
+            "revenue": "$1.8B",
+            "description": "Electric and autonomous vehicle manufacturer pushing boundaries in sustainable transportation.",
+            "website": "https://autodrive.example.com"
+        },
+        {
+            "id": 9,
+            "name": "UrbanNest Realty",
+            "industry": "Real Estate",
+            "location": "Dubai, UAE",
+            "founded": 2011,
+            "employees": 650,
+            "revenue": "$320M",
+            "description": "Premium real estate development and property management company across the Middle East.",
+            "website": "https://urbannest.example.com"
+        },
+        {
+            "id": 10,
+            "name": "ByteWave Media",
+            "industry": "Media",
+            "location": "Los Angeles, USA",
+            "founded": 2013,
+            "employees": 1100,
+            "revenue": "$250M",
+            "description": "Digital media and streaming platform delivering original content and interactive entertainment.",
+            "website": "https://bytewave.example.com"
+        },
+        {
+            "id": 11,
+            "name": "OceanBlue Logistics",
+            "industry": "Logistics",
+            "location": "Singapore",
+            "founded": 2009,
+            "employees": 5200,
+            "revenue": "$2.1B",
+            "description": "Global supply chain and logistics solutions provider with AI-optimized shipping routes.",
+            "website": "https://oceanblue.example.com"
+        },
+        {
+            "id": 12,
+            "name": "PulsePoint Analytics",
+            "industry": "Technology",
+            "location": "New York, USA",
+            "founded": 2017,
+            "employees": 400,
+            "revenue": "$75M",
+            "description": "Real-time data analytics platform helping businesses make faster, smarter decisions.",
+            "website": "https://pulsepoint.example.com"
+        },
+        {
+            "id": 13,
+            "name": "SkyVault Aerospace",
+            "industry": "Aerospace",
+            "location": "Toulouse, France",
+            "founded": 2006,
+            "employees": 7500,
+            "revenue": "$4.2B",
+            "description": "Aerospace engineering company designing next-generation satellite systems and launch vehicles.",
+            "website": "https://skyvault.example.com"
+        },
+        {
+            "id": 14,
+            "name": "Verdant Pharma",
+            "industry": "Healthcare",
+            "location": "Basel, Switzerland",
+            "founded": 2003,
+            "employees": 6000,
+            "revenue": "$5.8B",
+            "description": "Pharmaceutical company specializing in biologic therapies and precision medicine research.",
+            "website": "https://verdantpharma.example.com"
+        },
+        {
+            "id": 15,
+            "name": "IronForge Manufacturing",
+            "industry": "Manufacturing",
+            "location": "Osaka, Japan",
+            "founded": 1998,
+            "employees": 12000,
+            "revenue": "$8.5B",
+            "description": "Industrial manufacturing conglomerate producing advanced materials and precision components.",
+            "website": "https://ironforge.example.com"
+        },
+        {
+            "id": 16,
+            "name": "TerraVolt Energy",
+            "industry": "Energy",
+            "location": "Oslo, Norway",
+            "founded": 2019,
+            "employees": 350,
+            "revenue": "$45M",
+            "description": "Clean energy startup developing breakthrough battery storage and grid optimization tech.",
+            "website": "https://terravolt.example.com"
+        },
+        {
+            "id": 17,
+            "name": "SafeHarbor Insurance",
+            "industry": "Finance",
+            "location": "Toronto, Canada",
+            "founded": 2007,
+            "employees": 3200,
+            "revenue": "$1.5B",
+            "description": "Insurtech company leveraging AI for risk assessment and automated claims processing.",
+            "website": "https://safeharbor.example.com"
+        },
+        {
+            "id": 18,
+            "name": "Artisan Foods Co.",
+            "industry": "Food & Beverage",
+            "location": "Melbourne, Australia",
+            "founded": 2011,
+            "employees": 1800,
+            "revenue": "$380M",
+            "description": "Premium organic food company sourcing locally and distributing sustainable gourmet products.",
+            "website": "https://artisanfoods.example.com"
+        },
+        {
+            "id": 19,
+            "name": "CyberShield Security",
+            "industry": "Technology",
+            "location": "Tel Aviv, Israel",
+            "founded": 2015,
+            "employees": 750,
+            "revenue": "$200M",
+            "description": "Cybersecurity firm providing advanced threat detection, zero-trust architecture, and incident response.",
+            "website": "https://cybershield.example.com"
+        },
+        {
+            "id": 20,
+            "name": "Velocity Sports",
+            "industry": "Sports & Fitness",
+            "location": "Barcelona, Spain",
+            "founded": 2016,
+            "employees": 500,
+            "revenue": "$65M",
+            "description": "Sports tech company developing wearable analytics and performance tracking for athletes.",
+            "website": "https://velocitysports.example.com"
+        },
+        {
+            "id": 21,
+            "name": "Luminos Retail",
+            "industry": "Retail",
+            "location": "Shanghai, China",
+            "founded": 2013,
+            "employees": 9500,
+            "revenue": "$6.2B",
+            "description": "Omnichannel retail platform combining e-commerce, AR shopping, and smart logistics.",
+            "website": "https://luminos.example.com"
+        },
+        {
+            "id": 22,
+            "name": "EcoTravelz",
+            "industry": "Travel & Tourism",
+            "location": "Cape Town, South Africa",
+            "founded": 2017,
+            "employees": 280,
+            "revenue": "$32M",
+            "description": "Sustainable travel platform curating eco-friendly trips and carbon-neutral travel experiences.",
+            "website": "https://ecotravelz.example.com"
+        },
+        {
+            "id": 23,
+            "name": "QuantumLeap Computing",
+            "industry": "Technology",
+            "location": "Austin, USA",
+            "founded": 2020,
+            "employees": 200,
+            "revenue": "$28M",
+            "description": "Quantum computing startup building accessible quantum computing services for enterprise R&D.",
+            "website": "https://quantumleap.example.com"
+        },
+        {
+            "id": 24,
+            "name": "NovaBuild Construction",
+            "industry": "Construction",
+            "location": "São Paulo, Brazil",
+            "founded": 2004,
+            "employees": 4200,
+            "revenue": "$1.1B",
+            "description": "Construction and infrastructure company specializing in sustainable urban development projects.",
+            "website": "https://novabuild.example.com"
+        }
+    ]
+}
